@@ -1,0 +1,413 @@
+/* Estilos exclusivos do guia de identidade visual.
+   As cores e fontes vêm das variáveis de ../css/style.css. */
+
+/* ==== Capa ==== */
+.guia-capa {
+    background: var(--cor-principal);
+    color: #fff;
+    padding: 4rem 1.5rem;
+    background-image: radial-gradient(circle at 85% 30%, rgba(245, 165, 36, 0.18), transparent 45%);
+}
+
+.guia-capa-conteudo {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 1.5rem 2rem;
+}
+
+.guia-sobretitulo {
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 0.8rem;
+    color: var(--cor-destaque);
+    font-weight: 600;
+}
+
+.guia-logo {
+    font-family: var(--fonte-titulo);
+    font-size: clamp(2.6rem, 8vw, 4.5rem);
+    font-weight: 800;
+    line-height: 1.1;
+    letter-spacing: -0.03em;
+}
+
+.guia-logo span {
+    font-weight: 500;
+    color: var(--cor-destaque);
+}
+
+.guia-slogan {
+    font-size: 1.2rem;
+    color: #C9D2DE;
+}
+
+/* ==== Seções ==== */
+.guia {
+    max-width: 1000px;
+}
+
+.guia-secao {
+    padding: 2.5rem 0;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.guia-secao:last-child {
+    border-bottom: none;
+}
+
+.guia-numero {
+    font-family: var(--fonte-titulo);
+    font-weight: 700;
+    color: var(--cor-destaque-escura);
+    font-size: 0.9rem;
+}
+
+main.guia h2 {
+    font-size: 1.8rem;
+    margin-bottom: 0.6rem;
+}
+
+main.guia h3 {
+    margin: 2rem 0 0.6rem;
+    font-size: 1.1rem;
+}
+
+.guia-lead {
+    font-size: 1.1rem;
+    max-width: 70ch;
+}
+
+/* ==== Conceito ==== */
+.guia-conceito {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    margin-top: 1.5rem;
+}
+
+.guia-simbolo-grande {
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: 16px;
+    padding: 1.5rem;
+}
+
+.guia-anatomia {
+    flex: 1;
+    min-width: 260px;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+/* ==== Logotipo ==== */
+.guia-versoes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 1rem;
+    margin-top: 1.2rem;
+}
+
+.guia-versao-fundo {
+    display: grid;
+    place-items: center;
+    min-height: 150px;
+    border-radius: var(--raio);
+    padding: 1.5rem;
+}
+
+.guia-versao-fundo img {
+    max-width: 100%;
+    height: auto;
+}
+
+.fundo-claro {
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+}
+
+.fundo-escuro {
+    background: var(--cor-principal);
+}
+
+.fundo-ambar {
+    background: var(--cor-destaque);
+}
+
+.guia-versao figcaption {
+    font-size: 0.9rem;
+    margin-top: 0.5rem;
+    color: var(--cor-aco);
+}
+
+.guia-versao figcaption strong {
+    color: var(--cor-texto);
+}
+
+.guia-versao figcaption a {
+    display: block;
+    color: var(--cor-principal);
+    font-weight: 600;
+}
+
+.guia-regras {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 0 2rem;
+}
+
+.guia-protecao {
+    display: inline-block;
+    margin-top: 0.8rem;
+    padding: 16px; /* ¼ da altura do símbolo (64px) */
+    background: var(--cor-superficie);
+    outline: 2px dashed var(--cor-destaque);
+    outline-offset: -2px;
+    border-radius: 4px;
+}
+
+.guia-protecao img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    box-shadow: 0 0 0 1px var(--cor-borda);
+}
+
+.guia-minimos {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-top: 0.8rem;
+    padding: 1rem;
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    width: fit-content;
+}
+
+.guia-erros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(200px, 100%), 1fr));
+    gap: 1rem;
+}
+
+.guia-erros .guia-versao-fundo {
+    min-height: 110px;
+    padding: 1rem;
+    position: relative;
+}
+
+.guia-erros .guia-versao-fundo::after {
+    content: "✕";
+    position: absolute;
+    top: 0.4rem;
+    right: 0.5rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--cor-erro);
+    color: #fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+.guia-erros img {
+    width: 160px;
+}
+
+.guia-erros figcaption {
+    font-size: 0.9rem;
+    margin-top: 0.4rem;
+    color: var(--cor-erro);
+    font-weight: 600;
+}
+
+.erro-esticado { transform: scaleX(1.35) scaleY(0.8); }
+.erro-cor      { filter: hue-rotate(140deg) saturate(1.6); }
+.erro-girado   { transform: rotate(-14deg); }
+
+/* ==== Cores ==== */
+.guia-proporcao {
+    display: flex;
+    height: 28px;
+    gap: 2px;
+    border-radius: var(--raio);
+    overflow: hidden;
+    border: 1px solid var(--cor-borda);
+    margin-top: 1rem;
+}
+
+.guia-cores {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(210px, 100%), 1fr));
+    gap: 1rem;
+}
+
+.guia-cor {
+    display: flex;
+    flex-direction: column;
+    gap: 0.2rem;
+    text-align: left;
+    background: var(--cor-superficie);
+    color: var(--cor-texto);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 0 0 0.9rem;
+    overflow: hidden;
+    font-weight: 400;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.guia-cor:hover,
+.guia-cor:focus-visible {
+    background: var(--cor-superficie);
+    transform: translateY(-2px);
+    box-shadow: var(--sombra);
+}
+
+.guia-cor > :not(.amostra) {
+    padding: 0 0.9rem;
+}
+
+.amostra {
+    display: block;
+    height: 84px;
+    margin-bottom: 0.6rem;
+}
+
+.amostra-clara {
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+.guia-cor code {
+    font-size: 0.85rem;
+    color: var(--cor-aco);
+}
+
+.guia-cor small {
+    font-size: 0.8rem;
+    color: var(--cor-aco);
+    margin-top: 0.3rem;
+}
+
+.guia-status {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+/* ==== Tipografia ==== */
+.guia-fontes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.guia-fonte {
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 1.2rem;
+}
+
+.guia-fonte-nome {
+    font-weight: 600;
+    color: var(--cor-aco);
+}
+
+.guia-fonte-amostra {
+    font-size: 4.5rem;
+    line-height: 1.1;
+    font-weight: 500;
+    color: var(--cor-principal);
+}
+
+.guia-fonte-amostra.titulo,
+.guia-fonte-linha.titulo {
+    font-family: var(--fonte-titulo);
+    font-weight: 800;
+}
+
+.guia-fonte-uso {
+    font-size: 0.9rem;
+    color: var(--cor-aco);
+    margin-bottom: 0.8rem;
+}
+
+.guia-fonte-linha {
+    font-size: 1.1rem;
+    border-top: 1px solid var(--cor-grade);
+    padding-top: 0.8rem;
+}
+
+.guia-escala {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 1.2rem;
+}
+
+.escala-h1      { font-family: var(--fonte-titulo); font-weight: 700; font-size: 1.8rem; }
+.escala-h2      { font-family: var(--fonte-titulo); font-weight: 700; font-size: 1.2rem; }
+.escala-corpo   { font-size: 1rem; }
+.escala-legenda { font-size: 0.85rem; color: var(--cor-aco); }
+
+/* ==== Componentes ==== */
+.guia-componentes {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.guia-cards {
+    max-width: 520px;
+}
+
+.guia-cards .delta-bom {
+    color: var(--cor-ok);
+}
+
+/* ==== Tom de voz ==== */
+.guia-voz {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.guia-voz > div {
+    background: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio);
+    padding: 1.2rem;
+}
+
+main.guia .guia-voz h3 {
+    margin-top: 0;
+}
+
+.guia-voz p + p {
+    margin-top: 0.6rem;
+}
+
+.diga,
+.evite {
+    font-size: 0.9rem;
+    padding-left: 0.7rem;
+    border-left: 3px solid;
+}
+
+.diga  { border-color: var(--cor-ok); }
+.evite { border-color: var(--cor-erro); }
