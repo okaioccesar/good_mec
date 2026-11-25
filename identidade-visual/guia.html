@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoodMec - Identidade visual</title>
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="guia.css">
+</head>
+<body>
+
+  <header class="lateral">
+    <div class="lateral-topo">
+      <h1 class="marca">
+        <a href="../index.html">
+          <img src="icone.svg" alt="" width="40" height="40">
+          <span class="marca-nome">Good<span>Mec</span></span>
+        </a>
+      </h1>
+      <!-- Botão ☰: só aparece em telas pequenas (veja o CSS) -->
+      <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <p class="menu-grupo">Visão geral</p>
+      <a href="../index.html"><span class="icone icone-inicio" aria-hidden="true"></span>Início</a>
+      <p class="menu-grupo">Cadastros</p>
+      <a href="../clientes.html"><span class="icone icone-clientes" aria-hidden="true"></span>Clientes</a>
+      <a href="../veiculos.html"><span class="icone icone-veiculos" aria-hidden="true"></span>Veículos</a>
+      <p class="menu-grupo">Oficina</p>
+      <a href="../ordens.html"><span class="icone icone-ordens" aria-hidden="true"></span>Ordens de Serviço</a>
+      <a href="../orcamentos.html"><span class="icone icone-orcamentos" aria-hidden="true"></span>Orçamentos</a>
+      <a href="../agenda.html"><span class="icone icone-agenda" aria-hidden="true"></span>Agenda</a>
+      <a href="../pecas.html"><span class="icone icone-pecas" aria-hidden="true"></span>Peças</a>
+      <p class="menu-grupo">Cliente</p>
+      <a href="../relatorios.html"><span class="icone icone-relatorios" aria-hidden="true"></span>Relatórios</a>
+      <a href="../atendimento.html"><span class="icone icone-atendimento" aria-hidden="true"></span>Atendimento</a>
+      <div class="menu-rodape">
+      <a href="guia.html"><span class="icone icone-marca" aria-hidden="true"></span>Identidade visual</a>
+      </div>
+    </nav>
+  </header>
+  <!-- Fundo escuro atrás do menu aberto no celular -->
+  <div class="menu-fundo" hidden></div>
+
+  <!-- Capa -->
+  <section class="guia-capa">
+    <div class="guia-capa-conteudo">
+      <img src="icone.svg" alt="" width="112" height="112">
+      <div>
+        <p class="guia-sobretitulo">Guia de identidade visual</p>
+        <h2 class="guia-logo">Good<span>Mec</span></h2>
+        <p class="guia-slogan">Sua oficina em ordem.</p>
+      </div>
+    </div>
+  </section>
+
+  <main class="guia">
+
+    <!-- 1. Conceito -->
+    <section class="guia-secao">
+      <p class="guia-numero">01</p>
+      <h2>Conceito</h2>
+      <p class="guia-lead">
+        O GoodMec organiza o dia a dia da oficina: do primeiro contato com o cliente até a entrega do carro.
+        A marca precisa transmitir <strong>competência técnica</strong> e <strong>confiança</strong>, sem parecer fria.
+      </p>
+      <div class="guia-conceito">
+        <div class="guia-simbolo-grande">
+          <img src="icone.svg" alt="Símbolo GoodMec" width="180" height="180">
+        </div>
+        <ol class="guia-anatomia">
+          <li><strong>Engrenagem âmbar:</strong> a mecânica, o trabalho técnico e a energia da oficina.</li>
+          <li><strong>Check branco no centro:</strong> o serviço concluído e bem feito, que é a promessa do “Good”.</li>
+          <li><strong>Base Azul Motor:</strong> solidez e seriedade. O quadrado arredondado funciona bem como ícone de app e favicon.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 2. Logotipo -->
+    <section class="guia-secao">
+      <p class="guia-numero">02</p>
+      <h2>Logotipo</h2>
+      <p>O nome é escrito junto, com “Good” em peso <em>ExtraBold</em> e “Mec” em peso <em>Medium</em>. A diferença de peso separa as duas palavras sem precisar de espaço.</p>
+
+      <div class="guia-versoes">
+        <figure class="guia-versao">
+          <div class="guia-versao-fundo fundo-claro"><img src="logo.svg" alt="Logo GoodMec, versão principal" width="252" height="64"></div>
+          <figcaption>
+            <strong>Principal</strong> · para fundos claros
+            <a href="logo.svg" download>Baixar SVG</a>
+          </figcaption>
+        </figure>
+        <figure class="guia-versao">
+          <div class="guia-versao-fundo fundo-escuro"><img src="logo-negativo.svg" alt="Logo GoodMec, versão negativa" width="252" height="64"></div>
+          <figcaption>
+            <strong>Negativa</strong> · para fundos Azul Motor
+            <a href="logo-negativo.svg" download>Baixar SVG</a>
+          </figcaption>
+        </figure>
+        <figure class="guia-versao">
+          <div class="guia-versao-fundo fundo-claro"><img src="icone.svg" alt="Símbolo GoodMec" width="64" height="64"></div>
+          <figcaption>
+            <strong>Símbolo</strong> · favicon, avatar e espaços pequenos
+            <a href="icone.svg" download>Baixar SVG</a>
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="guia-regras">
+        <div>
+          <h3>Área de proteção</h3>
+          <p>Mantenha livre ao redor do logo um espaço igual a <strong>¼ da altura do símbolo</strong>. Nenhum texto ou imagem deve invadir essa área.</p>
+          <div class="guia-protecao"><img src="logo.svg" alt="" width="252" height="64"></div>
+        </div>
+        <div>
+          <h3>Tamanho mínimo</h3>
+          <p>Logo completo: <strong>120 px</strong> de largura (30 mm impresso).<br>Símbolo sozinho: <strong>24 px</strong> (8 mm impresso).</p>
+          <div class="guia-minimos">
+            <img src="logo.svg" alt="" width="120" height="30">
+            <img src="icone.svg" alt="" width="24" height="24">
+          </div>
+        </div>
+      </div>
+
+      <h3>Usos incorretos</h3>
+      <div class="guia-erros">
+        <figure><div class="guia-versao-fundo fundo-claro"><img src="logo.svg" alt="" class="erro-esticado"></div><figcaption>Não distorcer</figcaption></figure>
+        <figure><div class="guia-versao-fundo fundo-claro"><img src="logo.svg" alt="" class="erro-cor"></div><figcaption>Não trocar as cores</figcaption></figure>
+        <figure><div class="guia-versao-fundo fundo-ambar"><img src="logo.svg" alt=""></div><figcaption>Não usar sobre o âmbar</figcaption></figure>
+        <figure><div class="guia-versao-fundo fundo-claro"><img src="logo.svg" alt="" class="erro-girado"></div><figcaption>Não girar</figcaption></figure>
+      </div>
+    </section>
+
+    <!-- 3. Cores -->
+    <section class="guia-secao">
+      <p class="guia-numero">03</p>
+      <h2>Cores</h2>
+      <p>Clique em uma cor para copiar o código. A proporção aproximada de uso é <strong>60% neutros</strong>, <strong>30% Azul Motor</strong> e <strong>10% Âmbar</strong>.</p>
+
+      <div class="guia-proporcao" aria-hidden="true">
+        <span style="flex: 6; background: #F3F5F8;"></span>
+        <span style="flex: 3; background: #12263F;"></span>
+        <span style="flex: 1; background: #F5A524;"></span>
+      </div>
+
+      <h3>Cores da marca</h3>
+      <div class="guia-cores">
+        <button type="button" class="guia-cor" data-copiar="#12263F">
+          <span class="amostra" style="background: #12263F;"></span>
+          <strong>Azul Motor</strong><code>#12263F</code>
+          <small>Cabeçalho, botões e textos de destaque. 15,3:1 sobre branco.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#F5A524">
+          <span class="amostra" style="background: #F5A524;"></span>
+          <strong>Âmbar Faísca</strong><code>#F5A524</code>
+          <small>Detalhes e a página atual do menu. Use só sobre o Azul Motor (7,5:1) ou como preenchimento, nunca como texto em fundo claro.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#9A5B00">
+          <span class="amostra" style="background: #9A5B00;"></span>
+          <strong>Âmbar Escuro</strong><code>#9A5B00</code>
+          <small>Versão do âmbar para textos em fundo claro. 5,4:1 sobre branco.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#24456E">
+          <span class="amostra" style="background: #24456E;"></span>
+          <strong>Azul Motor Claro</strong><code>#24456E</code>
+          <small>Estado de hover dos botões e das marcas dos gráficos.</small>
+        </button>
+      </div>
+
+      <h3>Neutros</h3>
+      <div class="guia-cores">
+        <button type="button" class="guia-cor" data-copiar="#1B2430">
+          <span class="amostra" style="background: #1B2430;"></span>
+          <strong>Grafite</strong><code>#1B2430</code>
+          <small>Texto principal.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#5B6B7F">
+          <span class="amostra" style="background: #5B6B7F;"></span>
+          <strong>Cinza Aço</strong><code>#5B6B7F</code>
+          <small>Textos secundários e eixos. 5,4:1 sobre branco.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#D5DCE5">
+          <span class="amostra" style="background: #D5DCE5;"></span>
+          <strong>Borda</strong><code>#D5DCE5</code>
+          <small>Contornos de campos, tabelas e cartões.</small>
+        </button>
+        <button type="button" class="guia-cor" data-copiar="#F3F5F8">
+          <span class="amostra amostra-clara" style="background: #F3F5F8;"></span>
+          <strong>Névoa</strong><code>#F3F5F8</code>
+          <small>Fundo das páginas.</small>
+        </button>
+      </div>
+
+      <h3>Cores de status</h3>
+      <p>Reservadas para indicar situação. Aparecem <strong>sempre junto com um texto</strong> (ex.: “Atrasada”) e nunca como enfeite.</p>
+      <div class="guia-status">
+        <span class="badge badge-ok">Aprovado</span>
+        <span class="badge badge-info">Em execução</span>
+        <span class="badge badge-alerta">Aguardando</span>
+        <span class="badge badge-erro">Atrasada</span>
+        <span class="badge badge-neutro">Entregue</span>
+      </div>
+    </section>
+
+    <!-- 4. Tipografia -->
+    <section class="guia-secao">
+      <p class="guia-numero">04</p>
+      <h2>Tipografia</h2>
+      <p>As duas fontes são gratuitas (Google Fonts). Sem internet, o sistema usa Segoe UI ou Arial no lugar delas.</p>
+      <div class="guia-fontes">
+        <div class="guia-fonte">
+          <p class="guia-fonte-nome">Montserrat</p>
+          <p class="guia-fonte-amostra titulo">Aa</p>
+          <p class="guia-fonte-uso">Títulos, números dos indicadores e o logotipo. Pesos 600, 700 e 800.</p>
+          <p class="guia-fonte-linha titulo">Ordem de serviço #128 concluída</p>
+        </div>
+        <div class="guia-fonte">
+          <p class="guia-fonte-nome">Inter</p>
+          <p class="guia-fonte-amostra">Aa</p>
+          <p class="guia-fonte-uso">Textos, formulários, tabelas e botões. Pesos 400, 500 e 600.</p>
+          <p class="guia-fonte-linha">Pastilhas dianteiras gastas; recomendamos a troca em até 15 dias.</p>
+        </div>
+      </div>
+
+      <h3>Hierarquia</h3>
+      <div class="guia-escala">
+        <p class="escala-h1">Título da página · 1,8rem</p>
+        <p class="escala-h2">Título de seção · 1,2rem</p>
+        <p class="escala-corpo">Texto corrido · 1rem / altura de linha 1,5</p>
+        <p class="escala-legenda">Legendas e textos de apoio · 0,85rem</p>
+      </div>
+    </section>
+
+    <!-- 5. Componentes -->
+    <section class="guia-secao">
+      <p class="guia-numero">05</p>
+      <h2>Componentes</h2>
+      <p>Exemplos reais do sistema, usando o mesmo CSS das outras páginas.</p>
+      <div class="guia-componentes">
+        <div class="form-acoes">
+          <button type="button">Botão principal</button>
+          <button type="button" class="btn-secundario">Secundário</button>
+          <button type="button" class="btn-perigo">Excluir</button>
+        </div>
+        <div class="cards guia-cards">
+          <a class="card" href="../index.html">
+            <span class="card-titulo">Serviços concluídos</span>
+            <strong class="card-valor">24</strong>
+            <small class="delta delta-bom">▲ 6 vs. 30 dias anteriores</small>
+          </a>
+          <a class="card" href="../index.html">
+            <span class="card-titulo">Valor aprovado</span>
+            <strong class="card-valor">R$ 18.450,00</strong>
+            <small>soma dos orçamentos aprovados</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Tom de voz -->
+    <section class="guia-secao">
+      <p class="guia-numero">06</p>
+      <h2>Tom de voz</h2>
+      <div class="guia-voz">
+        <div>
+          <h3>Claro</h3>
+          <p>Explique como um bom mecânico explica: sem jargão desnecessário.</p>
+          <p class="diga"><strong>Diga:</strong> “As pastilhas do freio estão no fim e precisam ser trocadas.”</p>
+          <p class="evite"><strong>Evite:</strong> “Detectado desgaste crítico no sistema de frenagem.”</p>
+        </div>
+        <div>
+          <h3>Confiável</h3>
+          <p>Prometa só o que dá para cumprir e avise antes quando algo mudar.</p>
+          <p class="diga"><strong>Diga:</strong> “A peça chega quinta. Seu carro fica pronto sexta à tarde.”</p>
+          <p class="evite"><strong>Evite:</strong> “Fica pronto rapidinho!”</p>
+        </div>
+        <div>
+          <h3>Próximo</h3>
+          <p>Trate o cliente pelo nome e com cordialidade, sem exagero.</p>
+          <p class="diga"><strong>Diga:</strong> “Oi, Maria! O Argo já está pronto para retirada.”</p>
+          <p class="evite"><strong>Evite:</strong> “Prezado(a) cliente, informamos que…”</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GoodMec. Projeto acadêmico. · <a href="guia.html">Identidade visual</a></p>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,59 +1,160 @@
-<!DOCTYPE html> <!-- avisa ao navegador que é HTML5 -->
-<html lang="pt-BR"> <!-- Idioma da página -->
+<!DOCTYPE html>
+<html lang="pt-BR">
 <head>
-  <meta charset="UTF-8"> <!-- faz acentos e "ç" aparecerem certos -->
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
-  <!-- "viewport" essencial para a página funcionar bem no celular -->
-  <title>GoodMec - Clientes</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoodMec - Início</title>
+  <link rel="icon" href="identidade-visual/icone.svg" type="image/svg+xml">
+  <!-- Fontes da marca (sem internet, o CSS usa fontes do sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap">
   <link rel="stylesheet" href="css/style.css">
-   <!-- <link> do CSS no <head> e <script> do JS no final do <body>: é o padrão. O JS carrega por último para a página já existir quando ele rodar. -->
 </head>
 <body>
 
-  <header>
-  <!-- <header>, <nav>, <main>, <footer>: tags semânticas. Elas dizem o que cada bloco é, em vez de usar <div> para tudo. -->
-    <h1>GoodMec</h1>
-    <nav>
-      <a href="index.html">Início</a>
-      <a href="clientes.html">Clientes</a>
-      <a href="veiculos.html">Veículos</a>
-      <a href="ordens.html">Ordens de Serviço</a>
-      <a href="orcamentos.html">Orçamentos</a>
-      <a href="agenda.html">Agenda</a>
-      <a href="pecas.html">Peças</a>
-      <a href="relatorios.html">Relatórios</a>
+  <header class="lateral">
+    <div class="lateral-topo">
+      <h1 class="marca">
+        <a href="index.html">
+          <img src="identidade-visual/icone.svg" alt="" width="40" height="40">
+          <span class="marca-nome">Good<span>Mec</span></span>
+        </a>
+      </h1>
+      <!-- Botão ☰: só aparece em telas pequenas (veja o CSS) -->
+      <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <p class="menu-grupo">Visão geral</p>
+      <a href="index.html"><span class="icone icone-inicio" aria-hidden="true"></span>Início</a>
+      <p class="menu-grupo">Cadastros</p>
+      <a href="clientes.html"><span class="icone icone-clientes" aria-hidden="true"></span>Clientes</a>
+      <a href="veiculos.html"><span class="icone icone-veiculos" aria-hidden="true"></span>Veículos</a>
+      <p class="menu-grupo">Oficina</p>
+      <a href="ordens.html"><span class="icone icone-ordens" aria-hidden="true"></span>Ordens de Serviço</a>
+      <a href="orcamentos.html"><span class="icone icone-orcamentos" aria-hidden="true"></span>Orçamentos</a>
+      <a href="agenda.html"><span class="icone icone-agenda" aria-hidden="true"></span>Agenda</a>
+      <a href="pecas.html"><span class="icone icone-pecas" aria-hidden="true"></span>Peças</a>
+      <p class="menu-grupo">Cliente</p>
+      <a href="relatorios.html"><span class="icone icone-relatorios" aria-hidden="true"></span>Relatórios</a>
+      <a href="atendimento.html"><span class="icone icone-atendimento" aria-hidden="true"></span>Atendimento</a>
+      <div class="menu-rodape">
+      <a href="identidade-visual/guia.html"><span class="icone icone-marca" aria-hidden="true"></span>Identidade visual</a>
+      </div>
     </nav>
   </header>
+  <!-- Fundo escuro atrás do menu aberto no celular -->
+  <div class="menu-fundo" hidden></div>
 
-  <main>
-    <h2>Cadastro de Clientes</h2>
+  <main class="largo">
+    <!-- Topo: saudação + busca rápida -->
+    <div class="painel-topo">
+      <div>
+        <p class="saudacao" id="saudacao"></p>
+        <h2>Painel da oficina</h2>
+      </div>
+      <div class="busca">
+        <label for="busca-rapida" class="sr-only">Buscar</label>
+        <input type="search" id="busca-rapida" placeholder="Buscar cliente, placa ou nº da OS" autocomplete="off">
+        <ul id="resultados-busca" class="resultados-busca" hidden></ul>
+      </div>
+    </div>
 
-    <form id="form-cliente">
-      <label for="nome">Nome completo:</label>
-      <input type="text" id="nome" name="nome" required>
+    <!-- Aparece só quando ainda não existe nenhum dado -->
+    <div id="painel-vazio" class="painel-vazio" hidden>
+      <p><strong>Seu painel está vazio.</strong> Cadastre clientes e veículos ou carregue os dados de exemplo para ver o GoodMec funcionando.</p>
+      <a class="botao" href="#copia-seguranca">Ver opções de dados</a>
+    </div>
 
-      <label for="telefone">Telefone:</label>
-      <input type="tel" id="telefone" name="telefone" required>
+    <section class="bloco">
+      <div class="bloco-topo">
+        <h3>Desempenho</h3>
+        <!-- aria-pressed indica qual botão está selecionado -->
+        <div class="segmentado" id="periodo" role="group" aria-label="Período">
+          <button type="button" data-periodo="7">7 dias</button>
+          <button type="button" data-periodo="30">30 dias</button>
+          <button type="button" data-periodo="90">90 dias</button>
+          <button type="button" data-periodo="0">Tudo</button>
+        </div>
+      </div>
+      <div id="indicadores-periodo" class="cards"></div>
+    </section>
 
-      <label for="email">Email:</label>
-      <input type="email" id="email" name="email" required>
+    <section class="bloco">
+      <div class="bloco-topo"><h3>Agora na oficina</h3></div>
+      <div id="indicadores-agora" class="cards"></div>
+    </section>
 
-      <label for="CPF">CPF:</label>
-      <input type="text" id="CPF" name="CPF" required>
+    <div class="painel-grade">
+      <section class="bloco caixa">
+        <h3>Alertas</h3>
+        <ul id="alertas" class="alertas"></ul>
+      </section>
+      <section class="bloco caixa">
+        <div class="bloco-topo">
+          <h3>Próximos agendamentos</h3>
+          <a href="agenda.html">Ver agenda</a>
+        </div>
+        <ul id="proximos" class="proximos"></ul>
+      </section>
+    </div>
 
-      <label for="observacoes">Observações:</label>
-      <textarea id="observacoes" name="observacoes" rows="3"></textarea>
+    <section class="bloco">
+      <div class="bloco-topo">
+        <h3>Quadro de serviços</h3>
+        <p class="dica">Arraste os cartões entre as colunas (ou use ◀ ▶) para mudar o status. Clique em um cartão para ver os detalhes.</p>
+      </div>
+      <div id="quadro" class="quadro"></div>
+    </section>
 
-      <button type="submit">Salvar cliente
+    <div class="painel-grade">
+      <section class="bloco caixa">
+        <h3>Valor aprovado por mês</h3>
+        <p class="subtitulo">Orçamentos aprovados nos últimos 6 meses</p>
+        <div id="grafico-mensal" class="grafico"></div>
+        <details class="ver-tabela">
+          <summary>Ver como tabela</summary>
+          <div id="tabela-mensal"></div>
+        </details>
+      </section>
+      <section class="bloco caixa">
+        <h3>Serviços mais realizados</h3>
+        <p class="subtitulo" id="subtitulo-servicos"></p>
+        <div id="grafico-servicos" class="grafico"></div>
+        <details class="ver-tabela">
+          <summary>Ver como tabela</summary>
+          <div id="tabela-servicos"></div>
+        </details>
+      </section>
+    </div>
 
-      </button>
-    </form>
+    <section class="painel-dados" id="copia-seguranca">
+      <h3>Dados do sistema</h3>
+      <p>Os dados ficam salvos apenas neste navegador. Exporte uma cópia em JSON para guardar ou levar para outro computador.</p>
+      <div class="form-acoes">
+        <button type="button" id="exportar-dados">Exportar dados</button>
+        <button type="button" id="botao-importar" class="btn-secundario">Importar cópia</button>
+        <input type="file" id="importar-dados" accept=".json,application/json" hidden>
+        <button type="button" id="dados-exemplo" class="btn-secundario">Carregar dados de exemplo</button>
+        <button type="button" id="apagar-dados" class="btn-perigo">Apagar todos os dados</button>
+      </div>
+    </section>
   </main>
 
+  <!-- Janela de detalhes da ordem (preenchida pelo JavaScript) -->
+  <dialog id="dialogo-os" class="dialogo"></dialog>
+
+  <!-- Caixinha que aparece ao passar o mouse nos gráficos -->
+  <div id="tooltip-grafico" class="tooltip" role="tooltip" hidden></div>
+
   <footer>
-    <p>&copy; 2024 GoodMec. Todos os direitos reservados.</p>
+    <p>&copy; 2026 GoodMec. Projeto acadêmico. · <a href="identidade-visual/guia.html">Identidade visual</a></p>
   </footer>
 
   <script src="js/app.js"></script>
+  <script src="js/painel.js"></script>
 </body>
 </html>

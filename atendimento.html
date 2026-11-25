@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoodMec - Atendimento</title>
+  <link rel="icon" href="identidade-visual/icone.svg" type="image/svg+xml">
+  <!-- Fontes da marca (sem internet, o CSS usa fontes do sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="lateral">
+    <div class="lateral-topo">
+      <h1 class="marca">
+        <a href="index.html">
+          <img src="identidade-visual/icone.svg" alt="" width="40" height="40">
+          <span class="marca-nome">Good<span>Mec</span></span>
+        </a>
+      </h1>
+      <!-- Botão ☰: só aparece em telas pequenas (veja o CSS) -->
+      <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <p class="menu-grupo">Visão geral</p>
+      <a href="index.html"><span class="icone icone-inicio" aria-hidden="true"></span>Início</a>
+      <p class="menu-grupo">Cadastros</p>
+      <a href="clientes.html"><span class="icone icone-clientes" aria-hidden="true"></span>Clientes</a>
+      <a href="veiculos.html"><span class="icone icone-veiculos" aria-hidden="true"></span>Veículos</a>
+      <p class="menu-grupo">Oficina</p>
+      <a href="ordens.html"><span class="icone icone-ordens" aria-hidden="true"></span>Ordens de Serviço</a>
+      <a href="orcamentos.html"><span class="icone icone-orcamentos" aria-hidden="true"></span>Orçamentos</a>
+      <a href="agenda.html"><span class="icone icone-agenda" aria-hidden="true"></span>Agenda</a>
+      <a href="pecas.html"><span class="icone icone-pecas" aria-hidden="true"></span>Peças</a>
+      <p class="menu-grupo">Cliente</p>
+      <a href="relatorios.html"><span class="icone icone-relatorios" aria-hidden="true"></span>Relatórios</a>
+      <a href="atendimento.html"><span class="icone icone-atendimento" aria-hidden="true"></span>Atendimento</a>
+      <div class="menu-rodape">
+      <a href="identidade-visual/guia.html"><span class="icone icone-marca" aria-hidden="true"></span>Identidade visual</a>
+      </div>
+    </nav>
+  </header>
+  <!-- Fundo escuro atrás do menu aberto no celular -->
+  <div class="menu-fundo" hidden></div>
+
+  <main>
+    <h2>Atendimento ao cliente</h2>
+    <p class="intro">Simulação do atendimento automático (como seria no WhatsApp). Nenhuma mensagem é enviada de verdade.</p>
+
+    <div id="chat" class="chat" aria-live="polite"></div>
+
+    <form id="form-atendimento">
+      <div class="campo">
+        <label for="busca">Placa ou número da OS</label>
+        <input type="text" id="busca" name="busca" placeholder="ABC1D23 ou 12" required>
+      </div>
+
+      <div class="campo">
+        <label for="assunto">O que deseja?</label>
+        <select id="assunto" name="assunto">
+          <option value="status">Consultar status do serviço</option>
+          <option value="orcamento">Consultar orçamento</option>
+          <option value="relatorio">Consultar relatório</option>
+          <option value="humano">Falar com um atendente</option>
+        </select>
+      </div>
+
+      <div class="form-acoes">
+        <button type="submit">Enviar</button>
+      </div>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GoodMec. Projeto acadêmico. · <a href="identidade-visual/guia.html">Identidade visual</a></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoodMec - Agenda</title>
+  <link rel="icon" href="identidade-visual/icone.svg" type="image/svg+xml">
+  <!-- Fontes da marca (sem internet, o CSS usa fontes do sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="lateral">
+    <div class="lateral-topo">
+      <h1 class="marca">
+        <a href="index.html">
+          <img src="identidade-visual/icone.svg" alt="" width="40" height="40">
+          <span class="marca-nome">Good<span>Mec</span></span>
+        </a>
+      </h1>
+      <!-- Botão ☰: só aparece em telas pequenas (veja o CSS) -->
+      <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <p class="menu-grupo">Visão geral</p>
+      <a href="index.html"><span class="icone icone-inicio" aria-hidden="true"></span>Início</a>
+      <p class="menu-grupo">Cadastros</p>
+      <a href="clientes.html"><span class="icone icone-clientes" aria-hidden="true"></span>Clientes</a>
+      <a href="veiculos.html"><span class="icone icone-veiculos" aria-hidden="true"></span>Veículos</a>
+      <p class="menu-grupo">Oficina</p>
+      <a href="ordens.html"><span class="icone icone-ordens" aria-hidden="true"></span>Ordens de Serviço</a>
+      <a href="orcamentos.html"><span class="icone icone-orcamentos" aria-hidden="true"></span>Orçamentos</a>
+      <a href="agenda.html"><span class="icone icone-agenda" aria-hidden="true"></span>Agenda</a>
+      <a href="pecas.html"><span class="icone icone-pecas" aria-hidden="true"></span>Peças</a>
+      <p class="menu-grupo">Cliente</p>
+      <a href="relatorios.html"><span class="icone icone-relatorios" aria-hidden="true"></span>Relatórios</a>
+      <a href="atendimento.html"><span class="icone icone-atendimento" aria-hidden="true"></span>Atendimento</a>
+      <div class="menu-rodape">
+      <a href="identidade-visual/guia.html"><span class="icone icone-marca" aria-hidden="true"></span>Identidade visual</a>
+      </div>
+    </nav>
+  </header>
+  <!-- Fundo escuro atrás do menu aberto no celular -->
+  <div class="menu-fundo" hidden></div>
+
+  <main>
+    <h2>Agenda</h2>
+
+    <form id="form-agenda">
+      <input type="hidden" name="id">
+
+      <div class="campo">
+        <label for="clienteId">Cliente</label>
+        <select id="clienteId" name="clienteId" required></select>
+      </div>
+
+      <div class="campo">
+        <label for="veiculoId">Veículo</label>
+        <select id="veiculoId" name="veiculoId"></select>
+      </div>
+
+      <div class="campo">
+        <label for="data">Data</label>
+        <input type="date" id="data" name="data" required>
+      </div>
+
+      <div class="campo">
+        <label for="hora">Horário</label>
+        <input type="time" id="hora" name="hora" min="07:00" max="19:00" required>
+      </div>
+
+      <div class="campo campo-largo">
+        <label for="servico">Serviço</label>
+        <input type="text" id="servico" name="servico" placeholder="Ex.: revisão, troca de óleo, avaliação de barulho" required>
+      </div>
+
+      <div class="campo campo-largo">
+        <label for="observacoes">Observações</label>
+        <textarea id="observacoes" name="observacoes" rows="2"></textarea>
+      </div>
+
+      <div class="form-acoes">
+        <button type="submit">Agendar</button>
+      </div>
+    </form>
+
+    <div class="tabela-topo">
+      <h3>Agendamentos</h3>
+      <label class="filtro">Mostrar:
+        <select id="filtro-agenda">
+          <option value="proximos">Próximos</option>
+          <option value="todos">Todos</option>
+        </select>
+      </label>
+    </div>
+    <div class="tabela-wrapper">
+      <table id="tabela-agenda">
+        <thead>
+          <tr><th>Data</th><th>Hora</th><th>Cliente</th><th>Veículo</th><th>Serviço</th><th>Situação</th><th>Ações</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GoodMec. Projeto acadêmico. · <a href="identidade-visual/guia.html">Identidade visual</a></p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

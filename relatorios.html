@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoodMec - Relatórios</title>
+  <link rel="icon" href="identidade-visual/icone.svg" type="image/svg+xml">
+  <!-- Fontes da marca (sem internet, o CSS usa fontes do sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="lateral">
+    <div class="lateral-topo">
+      <h1 class="marca">
+        <a href="index.html">
+          <img src="identidade-visual/icone.svg" alt="" width="40" height="40">
+          <span class="marca-nome">Good<span>Mec</span></span>
+        </a>
+      </h1>
+      <!-- Botão ☰: só aparece em telas pequenas (veja o CSS) -->
+      <button type="button" class="menu-botao" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
+        <span></span>
+      </button>
+    </div>
+
+    <nav id="menu-principal" aria-label="Menu principal">
+      <p class="menu-grupo">Visão geral</p>
+      <a href="index.html"><span class="icone icone-inicio" aria-hidden="true"></span>Início</a>
+      <p class="menu-grupo">Cadastros</p>
+      <a href="clientes.html"><span class="icone icone-clientes" aria-hidden="true"></span>Clientes</a>
+      <a href="veiculos.html"><span class="icone icone-veiculos" aria-hidden="true"></span>Veículos</a>
+      <p class="menu-grupo">Oficina</p>
+      <a href="ordens.html"><span class="icone icone-ordens" aria-hidden="true"></span>Ordens de Serviço</a>
+      <a href="orcamentos.html"><span class="icone icone-orcamentos" aria-hidden="true"></span>Orçamentos</a>
+      <a href="agenda.html"><span class="icone icone-agenda" aria-hidden="true"></span>Agenda</a>
+      <a href="pecas.html"><span class="icone icone-pecas" aria-hidden="true"></span>Peças</a>
+      <p class="menu-grupo">Cliente</p>
+      <a href="relatorios.html"><span class="icone icone-relatorios" aria-hidden="true"></span>Relatórios</a>
+      <a href="atendimento.html"><span class="icone icone-atendimento" aria-hidden="true"></span>Atendimento</a>
+      <div class="menu-rodape">
+      <a href="identidade-visual/guia.html"><span class="icone icone-marca" aria-hidden="true"></span>Identidade visual</a>
+      </div>
+    </nav>
+  </header>
+  <!-- Fundo escuro atrás do menu aberto no celular -->
+  <div class="menu-fundo" hidden></div>
+
+  <main>
+    <h2>Relatórios de Serviço</h2>
+    <p class="intro">Ao salvar o relatório, a ordem é marcada como concluída. Use "Imprimir / PDF" para gerar a versão do cliente.</p>
+
+    <form id="form-relatorio">
+      <input type="hidden" name="id">
+
+      <div class="campo">
+        <label for="ordemId">Ordem de serviço</label>
+        <select id="ordemId" name="ordemId" required></select>
+      </div>
+
+      <div class="campo">
+        <label for="responsavel">Responsável</label>
+        <input type="text" id="responsavel" name="responsavel" required>
+      </div>
+
+      <div class="campo campo-largo">
+        <label for="servicosRealizados">Serviços realizados</label>
+        <textarea id="servicosRealizados" name="servicosRealizados" rows="4" required></textarea>
+      </div>
+
+      <div class="campo campo-largo">
+        <label for="pecasUtilizadas">Peças utilizadas</label>
+        <textarea id="pecasUtilizadas" name="pecasUtilizadas" rows="3"></textarea>
+      </div>
+
+      <div class="campo campo-largo">
+        <label for="recomendacoes">Recomendações ao cliente</label>
+        <textarea id="recomendacoes" name="recomendacoes" rows="3"></textarea>
+      </div>
+
+      <div class="form-acoes">
+        <button type="submit">Salvar relatório</button>
+      </div>
+    </form>
+
+    <h3>Relatórios emitidos</h3>
+    <div class="tabela-wrapper">
+      <table id="tabela-relatorios">
+        <thead>
+          <tr><th>Ordem</th><th>Cliente</th><th>Responsável</th><th>Data</th><th>Ações</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 GoodMec. Projeto acadêmico. · <a href="identidade-visual/guia.html">Identidade visual</a></p>
+  </footer>
+
+  <!-- Área usada só na impressão do relatório (preenchida pelo JavaScript). -->
+  <div id="area-impressao"></div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
