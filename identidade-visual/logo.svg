@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 252 64" role="img" aria-label="GoodMec">
+  <rect width="64" height="64" rx="14" fill="#12263F"/>
+  <g fill="#F5A524">
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(0 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(45 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(90 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(135 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(180 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(225 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(270 32 32)"/>
+    <rect x="28" y="8" width="8" height="9" rx="2" transform="rotate(315 32 32)"/>
+    <circle cx="32" cy="32" r="17"/>
+  </g>
+  <circle cx="32" cy="32" r="10.5" fill="#12263F"/>
+  <path d="M27 32.5l3.6 3.6L37.5 29" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="78" y="43" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-size="31" letter-spacing="-0.5">
+    <tspan font-weight="800" fill="#12263F">Good</tspan><tspan font-weight="500" fill="#12263F">Mec</tspan>
+  </text>
+</svg>
