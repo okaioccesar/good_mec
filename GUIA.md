@@ -68,7 +68,18 @@ A aplicação permite acompanhar uma ordem de serviço desde o cadastro do clien
 - Serviços concluídos;
 - Orçamentos aprovados;
 - Tempo médio de conclusão;
-- Valores dos orçamentos.
+- Valores dos orçamentos;
+- Comparação com o período anterior (7, 30 ou 90 dias);
+- Quadro de serviços com arrastar e soltar para mudar o status;
+- Alertas de atrasos e pendências;
+- Gráficos de valor aprovado por mês e serviços mais realizados;
+- Busca rápida por cliente, placa ou número da OS;
+- Dados de exemplo para demonstração.
+
+### 🎨 Identidade visual
+- Logotipo, símbolo e versão negativa em SVG;
+- Paleta de cores, tipografia e tom de voz;
+- Guia completo em `identidade-visual/guia.html`.
 
 ### 💾 Dados
 - Armazenamento local no navegador;
@@ -85,6 +96,7 @@ O projeto atualmente utiliza:
 
 - **HTML5** — estrutura das páginas;
 - **CSS3** — estilização, layout e responsividade;
+- **JavaScript** — regras de negócio, eventos e manipulação do DOM (sem bibliotecas);
 - **LocalStorage** — armazenamento local das informações.
 
 
